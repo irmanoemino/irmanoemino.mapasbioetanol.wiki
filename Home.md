@@ -1,4 +1,4 @@
-# **Links de datos y de mapas**
+# **Links de datos y mapas**
 
 ## DATOS:
 [https://datos.agroindustria.gob.ar/dataset/estimaciones-agricolas](https://datos.agroindustria.gob.ar/dataset/estimaciones-agricolas)
